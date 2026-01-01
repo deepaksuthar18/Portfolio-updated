@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Deepak Suthar | AI/ML Engineer</title>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  
+  <!-- Icons -->
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  
+  <!-- Background Blobs -->
+  <div class="blob-cont">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+  </div>
+
+  <!-- Background Animation Canvas -->
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- Navbar -->
+  <nav class="navbar glass">
+    <a href="#" class="nav-logo">Portfolio</a>
+    <div class="nav-links">
+      <a href="#home" class="active"><i class='bx bx-home-alt-2'></i> Home</a>
+      <a href="#about"><i class='bx bx-user'></i> About</a>
+      <a href="#skills"><i class='bx bx-code-alt'></i> Skills</a>
+      <a href="#projects"><i class='bx bx-grid-alt'></i> Projects</a>
+      <a href="#contact"><i class='bx bx-message-square-dots'></i> Contact</a>
+      <a href="file:///D:/Deepak_Suthar_resume.pdf" target="_blank"><i class='bx bx-file'></i> Resume</a>
+    </div>
+    <div class="menu-toggle"><i class='bx bx-menu'></i></div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <p class="hero-greeting">Hello, I'm Deepak.</p>
+        <h1 class="hero-title">AI/ML Engineer <br> <span style="font-size: 0.5em; font-weight:400; color:var(--text-secondary);">Computer Vision & NLP</span></h1>
+        <p class="hero-subtitle">Building intelligent systems that <span id="typed-text"></span></p>
+        
+        <div class="hero-btns">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="#contact" class="btn btn-secondary">Contact Me</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title reveal">About Me</h2>
+      <div class="about-content glass" style="padding: 40px; border-radius: 24px;">
+        <div class="about-text reveal">
+          <p>
+            I’m a Computer Engineering student specializing in **Artificial Intelligence and Machine Learning**, with a deep passion for **Computer Vision** and **Natural Language Processing**.
+          </p>
+          <p>
+            I don't just build models; I build solutions. From detecting healthcare fraud to creating intelligent vision systems, I focus on the "why" and "how" behind every algorithm. My goal is to bridge the gap between theoretical AI and real-world impact.
+          </p>
+          <div class="about-stats">
+            <div class="stat-item">
+              <h4>10+</h4>
+              <p>Projects Completed</p>
+            </div>
+            <!-- <div class="stat-item">
+              <h4>5+</h4>
+              <p>Certifications</p>
+            </div> -->
+            <!-- Add more stats if available -->
+          </div>
+        </div>
+        <div class="about-image reveal">
+           <!-- Ideally a clean profile picture or a Memoji style illustration -->
+           <img src="image/IMG_20210304_142700_787.jpg" alt="Deepak Suthar" style="width: 100%; max-width: 350px; border-radius: 24px; margin: 0 auto; box-shadow: 0 20px 40px rgba(0,0,0,0.1);">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section">
+    <div class="container">
+      <h2 class="section-title reveal">Domain specialization</h2>
+      <div class="skills-grid">
+        
+        <div class="skill-card glass reveal">
+          <i class='bx bx-brain skill-icon'></i>
+          <h3>Machine Learning</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Regression</span>
+            <span class="skill-tag">Classification</span>
+            <span class="skill-tag">Random Forest</span>
+            <span class="skill-tag">Decision Tree</span>
+            <span class="skill-tag">Naive Bayes</span>
+            <span class="skill-tag">SVM</span>
+            <span class="skill-tag">XGBoost</span>
+            <span class="skill-tag">Scikit-Learn</span>
+          </div>
+        </div>
+
+        <div class="skill-card glass reveal" style="transition-delay: 0.1s;">
+          <i class='bx bx-camera-movie skill-icon'></i>
+          <h3>Computer Vision</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">OpenCV</span>
+            <span class="skill-tag">YOLO</span>
+            <span class="skill-tag">Object Detection</span>
+            <span class="skill-tag">CNNs</span>
+            <span class="skill-tag">segmentation</span>
+            <span class="skill-tag">object tracking</span>
+            <span class="skill-tag">image classification</span>
+            <span class="skill-tag">object detection</span>
+            <span class="skill-tag">data preprocessing/annotation</span>
+          </div>
+        </div>
+
+        <div class="skill-card glass reveal" style="transition-delay: 0.2s;">
+          <i class='bx bx-message-rounded-dots skill-icon'></i>
+          <h3>NLP</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Transformers</span>
+            <span class="skill-tag">BERT</span>
+            <span class="skill-tag">LLMs</span>
+            <span class="skill-tag">Sentiment Analysis</span>
+            <span class="skill-tag">NLTK</span>
+            <span class="skill-tag">Spacy</span>
+            <span class="skill-tag">Gensim</span>
+            <span class="skill-tag">Word2Vec</span>
+            <span class="skill-tag">Text-classification</span>
+          </div>
+        </div>
+
+        <div class="skill-card glass reveal" style="transition-delay: 0.3s;">
+          <i class='bx bx-atom skill-icon'></i>
+          <h3>Deep Learning</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">PyTorch</span>
+            <span class="skill-tag">TensorFlow</span>
+            <span class="skill-tag">Keras</span>
+            <span class="skill-tag">CNN</span>
+            <span class="skill-tag">RNN/LSTM</span>
+            <span class="skill-tag">GANs</span>
+          </div>
+        </div>
+
+        <div class="skill-card glass reveal" style="transition-delay: 0.3s;">
+          <i class='bx bx-bot skill-icon'></i>
+          <h3>Generative AI</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">LLMs</span>
+            <span class="skill-tag">OpenAI</span>
+            <span class="skill-tag">HuggingFace</span>
+            <span class="skill-tag">Ollama</span>
+            <span class="skill-tag">Transformers</span>
+          </div>
+        </div>
+
+        <div class="skill-card glass reveal" style="transition-delay: 0.3s;">
+          <i class='bx bx-palette skill-icon'></i>
+          <h3>Front-end & UI/UX</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">HTML</span>
+            <span class="skill-tag">CSS</span>
+            <span class="skill-tag">JS</span>
+            <span class="skill-tag">Figma</span>
+            <span class="skill-tag">Canva</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section">
+    <div class="container">
+      <h2 class="section-title reveal">Featured Projects</h2>
+      <div class="project-grid">
+        
+        <div class="project-card glass reveal">
+          <!-- Placeholder or Gradient Image -->
+          <div style="height: 180px; background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%); display: flex; align-items: center; justify-content: center;">
+             <i class='bx bx-pulse' style="font-size: 4rem; color: #fff;"></i>
+          </div>
+          <div class="project-content">
+            <h3 class="project-title">Fraud Detection System</h3>
+            <p class="project-desc">Advanced ML model detecting fraudulent healthcare claims with high precision using classification algorithms.</p>
+            <a href="https://github.com/deepaksuthar18/Fraud-Detection-System-in-Healthcare-Insurance" target="_blank" class="project-link">
+              View on GitHub <i class='bx bx-right-arrow-alt'></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card glass reveal" style="transition-delay: 0.1s;">
+          <div style="height: 180px; background: linear-gradient(135deg, #a18cd1 0%, #fbc2eb 100%); display: flex; align-items: center; justify-content: center;">
+             <i class='bx bx-home-heart' style="font-size: 4rem; color: #fff;"></i>
+          </div>
+          <div class="project-content">
+            <h3 class="project-title">House Price Predictor</h3>
+            <p class="project-desc">Real-time real estate valuation tool using Linear Regression and SVM for accurate price estimation.</p>
+            <a href="https://github.com/deepaksuthar18/House-price-prediciton" target="_blank" class="project-link">
+              View on GitHub <i class='bx bx-right-arrow-alt'></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card glass reveal" style="transition-delay: 0.2s;">
+          <div style="height: 180px; background: linear-gradient(135deg, #84fab0 0%, #8fd3f4 100%); display: flex; align-items: center; justify-content: center;">
+             <i class='bx bx-check-shield' style="font-size: 4rem; color: #fff;"></i>
+          </div>
+          <div class="project-content">
+            <h3 class="project-title">Loan Approval System</h3>
+            <p class="project-desc">Interactive Streamlit dashboard predicting loan eligibility using Random Forest and Decision Trees.</p>
+            <a href="https://github.com/deepaksuthar18/Home-loan-approval" target="_blank" class="project-link">
+              View on GitHub <i class='bx bx-right-arrow-alt'></i>
+            </a>
+          </div>
+        </div>
+
+         <div class="project-card glass reveal" style="transition-delay: 0.3s;">
+          <div style="height: 180px; background: linear-gradient(135deg, #fccb90 0%, #d57eeb 100%); display: flex; align-items: center; justify-content: center;">
+             <i class='bx bx-cloud-rain' style="font-size: 4rem; color: #fff;"></i>
+          </div>
+          <div class="project-content">
+            <h3 class="project-title">Weather Predictor App</h3>
+            <p class="project-desc">Forecasts temperature and humidity with an interactive UI built on Streamlit.</p>
+            <a href="https://github.com/deepaksuthar18/weather-prediction" target="_blank" class="project-link">
+              View on GitHub <i class='bx bx-right-arrow-alt'></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card glass reveal" style="transition-delay: 0.1s;">
+          <div style="height: 180px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); display: flex; align-items: center; justify-content: center;">
+             <i class='bx bx-car' style="font-size: 4rem; color: #fff;"></i>
+          </div>
+          <div class="project-content">
+            <h3 class="project-title">AI Traffic Monitoring</h3>
+            <p class="project-desc">Real-time traffic analysis using YOLO and DeepSORT for vehicle detection, tracking, and counting.</p>
+            <a href="https://github.com/deepaksuthar18/vehicle_object_traking_and_analysis" target="_blank" class="project-link">
+              View on GitHub <i class='bx bx-right-arrow-alt'></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card glass reveal" style="transition-delay: 0.2s;">
+          <div style="height: 180px; background: linear-gradient(135deg, #ff9a9e 0%, #ff5252 100%); display: flex; align-items: center; justify-content: center;">
+             <i class='bx bx-heart-circle' style="font-size: 4rem; color: #fff;"></i>
+          </div>
+          <div class="project-content">
+            <h3 class="project-title">Heart Disease Prediction</h3>
+            <p class="project-desc">Predictive analysis system leveraging ML to assess heart disease risk based on clinical parameters.</p>
+            <a href="https://github.com/deepaksuthar18/heart-disease-prediction-" target="_blank" class="project-link">
+              View on GitHub <i class='bx bx-right-arrow-alt'></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card glass reveal" style="transition-delay: 0.3s;">
+          <div style="height: 180px; background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); display: flex; align-items: center; justify-content: center;">
+             <i class='bx bx-video' style="font-size: 4rem; color: #fff;"></i>
+          </div>
+          <div class="project-content">
+            <h3 class="project-title">Cricket Shot Analysis</h3>
+            <p class="project-desc">Automated cricket shot classification using deep learning and pose estimation.</p>
+            <a href="https://github.com/deepaksuthar18/Cricket_Shot_classification-" target="_blank" class="project-link">
+              View on GitHub <i class='bx bx-right-arrow-alt'></i>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Certificates Section -->
+  <section id="certificates" class="section">
+    <div class="container">
+      <h2 class="section-title reveal">Certifications</h2>
+      <div class="certificates-wrapper reveal">
+        <div class="certificates-track" id="certificatesTrack">
+          <!-- Images populated via JS or static -->
+          <div class="cert-item" onclick="openModal('image/15.png')"><img src="image/15.png" alt="Certificate"></div>
+          <div class="cert-item" onclick="openModal('image/158.png')"><img src="image/158.png" alt="Certificate"></div>
+          <div class="cert-item" onclick="openModal('image/Deepak_Feb_2024_participation_49378.jpg')"><img src="image/Deepak_Feb_2024_participation_49378.jpg" alt="Certificate"></div>
+           <div class="cert-item" onclick="openModal('image/Deepak_Feb_2024_project_completion_49378.jpg')"><img src="image/Deepak_Feb_2024_project_completion_49378.jpg" alt="Certificate"></div>
+           <!-- Add more if needed -->
+        </div>
+        <p style="text-align: center; margin-top: 20px; font-size: 0.9rem; opacity: 0.6;">(Scroll to see more)</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section">
+    <div class="container">
+      <h2 class="section-title reveal">Get In Touch</h2>
+      <div class="contact-container glass reveal" style="padding: 40px; border-radius: 24px;">
+        <form id="contactForm">
+          <div class="form-group">
+            <input type="text" placeholder="Your Name" class="form-input" required>
+          </div>
+          <div class="form-group">
+            <input type="email" placeholder="Your Email" class="form-input" required>
+          </div>
+          <div class="form-group">
+            <textarea placeholder="Your Message" class="form-input" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+        </form>
+        
+        <div style="margin-top: 40px; display: flex; justify-content: center; gap: 30px;">
+           <a href="https://www.linkedin.com/in/deepak-suthar-1a91a6279" target="_blank" style="font-size: 2rem;"><i class='bx bxl-linkedin-square'></i></a>
+           <a href="https://www.instagram.com/deepaksuthar___18/" target="_blank" style="font-size: 2rem;"><i class='bx bxl-instagram'></i></a>
+           <a href="mailto:deepaksuthar1818@gmail.com" style="font-size: 2rem;"><i class='bx bx-envelope'></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer style="text-align: center; padding: 40px; color: var(--text-secondary);">
+    <p>&copy; 2025 Deepak Suthar.</p>
+  </footer>
+
+  <!-- Modal -->
+  <div id="imgModal" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.8); z-index: 2000; justify-content: center; align-items: center; backdrop-filter: blur(10px);">
+    <span style="position: absolute; top: 30px; right: 40px; color: white; font-size: 40px; cursor: pointer;" onclick="closeModal()">&times;</span>
+    <img id="modalContent" src="" style="max-width: 90%; max-height: 85vh; border-radius: 12px; box-shadow: 0 0 50px rgba(0,0,0,0.5);">
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+  <script src="bg-animation.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
